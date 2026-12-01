@@ -70,4 +70,4 @@ export const getProfit: SoldExtractFunction<number> = (...props) =>
   (getSoldPrice(...props) - getBuyPrice(...props)) * getBuyQuantity(...props);
 
 export const getReturnRatio: SoldExtractFunction<number> = (...props) =>
-  getPercentage(getProfit(...props), getBuyPrice(...props));
+  getPercentage(getProfit(...props), getBuyTotal(...props));
